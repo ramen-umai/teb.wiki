@@ -9,11 +9,13 @@
 
 ***
 **すぐに使える`JavaScriptコード`集**<br><br>
-コード、使い方意味など
-* `window.alert()`　`()`の中に値をいれて使います。警告ダイアログが表示されます。<br>
+`window.alert()`<br><br>`()`の中に値をいれて使います。警告ダイアログが表示されます。<br>
 引数を使う場合は、`window.alert(因数名)`と使います。(`args.`は必要ありません)
 
 ![読み込めませんでした](https://ramen-umai.github.io/teb/images1.png)<br>このようになります
 
-* `window.confirm()`　`()`の中に値をいれて使います。alertの時の様なダイアログを表示し、OK/NO(true or false)を選択させます。<br>
-引数を使う場合は、`window.alert(因数名)`と使います。(`args.`は必要ありません)
+`window.confirm()`<br><br>`()`の中に値をいれて使います。alertの時の様なダイアログを表示し、OK/NO(true or false)を選択させます。<br>
+引数を使う場合は、`window.confirm(因数名)`と使います。(`args.`は必要ありません)<br><br>
+
+`window.prompt()`<br><br>`()`の中に値をいれて使います。alertの時の様なダイアログを表示し、相手の入力をゲットできます。<br>
+引数を使う場合は、`window.prompt(因数名)`と使います。(`args.`は必要ありません)
